@@ -1,0 +1,16 @@
+.git
+.gitignore
+.DS_Store
+.env
+.env.local
+node_modules
+dist
+.angular
+target
+.vscode
+.idea
+*.log
+README.md
+docker-compose.yml
+.dockerignore
+.gitattributes
