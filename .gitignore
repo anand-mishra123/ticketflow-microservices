@@ -14,9 +14,10 @@ dist/
 angular-frontend/dist/
 angular-frontend/.angular/
 
-# IDE
+# IDE / tooling
 .vscode/
 .idea/
+.claude/
 *.swp
 *.swo
 *~
